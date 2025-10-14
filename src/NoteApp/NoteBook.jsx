@@ -204,7 +204,7 @@ const NoteBook = () => {
         </div>
 
         <div className="current-Note-info">
-          <h1>✨ Your Last Written Note Appears Below 👇</h1>
+          <h1>✨ Recent Note👇</h1>
         </div>
         <div className="content-box">
           <div className="content-header" >
